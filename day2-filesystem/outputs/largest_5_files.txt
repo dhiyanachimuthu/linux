@@ -1,0 +1,5 @@
+40K	/home/dhiya/linux-phase1/day1-environment/screenshots/day1_colors.png
+36K	/home/dhiya/linux-phase1/.git/objects/47/e405a008b4b607056d1bd7db544dd63985f521
+8.0K	/home/dhiya/linux-phase1/.git/hooks/pre-rebase.sample
+8.0K	/home/dhiya/linux-phase1/.git/hooks/fsmonitor-watchman.sample
+8.0K	/home/dhiya/.bashrc

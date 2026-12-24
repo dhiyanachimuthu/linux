@@ -1,0 +1,15 @@
+/var/log/fontconfig.log
+/var/log/bootstrap.log
+/var/log/auth.log
+/var/log/apt/term.log
+/var/log/apt/history.log
+/var/log/alternatives.log
+/var/log/landscape/landscape-config.log
+/var/log/landscape/sysinfo.log
+/var/log/dpkg.log
+/var/log/kern.log
+/var/log/unattended-upgrades/unattended-upgrades-dpkg.log
+/var/log/unattended-upgrades/unattended-upgrades.log
+/var/log/unattended-upgrades/unattended-upgrades-shutdown.log
+/home/dhiya/.cache/ubuntu-pro/ubuntu-pro.log
+/home/dhiya/.landscape/sysinfo.log
