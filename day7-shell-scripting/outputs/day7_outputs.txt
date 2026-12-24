@@ -1,0 +1,42 @@
+=== sys_info.sh ===
+=== System Information ===
+Hostname: LAPTOP-5MECPVH9
+User:     dhiya
+OS:       Linux 6.18.58.1-microsoft-standard-WSL2
+Uptime:   up 23 minutes
+
+=== check_file.sh (valid & missing) ===
+PASS: 'notes/day7_notes.md' exists.
+FAIL: 'nonexistent.txt' does not exist.
+
+=== check_disk.sh ===
+Root Disk Usage: 1% (Threshold: 80%)
+Status: PASS
+
+=== check_process.sh ===
+PASS: Process 'bash' is running.
+
+=== backup_dir.sh ===
+Backup created: /home/dhiya/linux-phase1/day7-shell-scripting/outputs/backup_20261224_060317.tar.gz
+
+=== gen_log.sh ===
+Log entry added to: /home/dhiya/linux-phase1/day7-shell-scripting/outputs/activity_2026-12-24.log
+
+============================================
+        SYSTEM HEALTH CHECK REPORT
+============================================
+Hostname          : LAPTOP-5MECPVH9
+Current User      : dhiya
+IP Address        : 172.28.76.182
+CPU               : AMD Ryzen AI 5 340 w/ Radeon 840M (12 cores)
+Disk Usage (/)    : 1%
+Memory Usage      : 8%
+Running Processes : 31
+System Uptime     : up 23 minutes
+--------------------------------------------
+              HEALTH CHECKS
+--------------------------------------------
+[PASS] Disk usage (1%) is below 80%
+[PASS] Memory usage (8%) is below 85%
+[PASS] Network connectivity is active
+============================================
