@@ -14,14 +14,14 @@ Repository tracking notes, commands, outputs, scripts, screenshots, and troubles
 
 | Task | Topic | Status | Key Deliverables |
 | :--- | :--- | :--- | :--- |
-| Task 1 | Installation & Environment | `[ ]` / `[x]` | Shell/PATH notes, `.bashrc` & `LS_COLORS` customization, `~/bin` setup |
-| Task 2 | Filesystem & Navigation | `[ ]` / `[x]` | FHS map, `.log` search, top 5 largest files commands |
-| Task 3 | Permissions & Ownership | `[ ]` / `[x]` | `chmod`/`chown`/`chgrp`/`umask` practice, shared/read-only dirs, permission fix |
-| Task 4 | Text Processing | `[ ]` / `[x]` | Log searches, IP extraction, `grep`/`awk`/`sed`/`sort`/`uniq`/`cut`/`tr`/`wc` pipelines |
-| Task 5 | Package Management & Processes | `[ ]` / `[x]` | `apt`/`dpkg`/`snap`, job/process control, `systemd` service unit |
-| Task 6 | Networking & Connectivity | `[ ]` / `[x]` | IP/MAC/gateway/DNS/port checks, `ss`/`dig`/`traceroute`, IP vs. domain troubleshooting |
-| Task 7 | Shell Scripting & Automation | `[ ]` / `[x]` | Automation scripts, CLI arguments, error handling, System Health Check script |
-| Task 8 | System Monitoring, Logs & Automation | `[ ]` / `[x]` | `/var/log` & `journalctl` analysis, monitoring script, System Monitoring Report |
+| Task 1 | Installation & Environment | ✅ Completed | Shell/PATH notes, `.bashrc` & `LS_COLORS` customization, `~/bin` setup |
+| Task 2 | Filesystem & Navigation | ✅ Completed | FHS map, `.log` search, top 5 largest files commands |
+| Task 3 | Permissions & Ownership | ✅ Completed | `chmod`/`chown`/`chgrp`/`umask` practice, shared/read-only dirs, permission fix |
+| Task 4 | Text Processing | ✅ Completed | Log searches, IP extraction, `grep`/`awk`/`sed`/`sort`/`uniq`/`cut`/`tr`/`wc` pipelines |
+| Task 5 | Package Management & Processes | ✅ Completed | `apt`/`dpkg`/`snap`, job/process control, `systemd` service unit |
+| Task 6 | Networking & Connectivity | ✅ Completed | IP/MAC/gateway/DNS/port checks, `ss`/`dig`/`traceroute`, IP vs. domain troubleshooting |
+| Task 7 | Shell Scripting & Automation | ✅ Completed | Automation scripts, CLI arguments, error handling, System Health Check script |
+| Task 8 | System Monitoring, Logs & Automation | ✅ Completed | `/var/log` & `journalctl` analysis, monitoring script, System Monitoring Report |
 
 ## Task Breakdown
 
