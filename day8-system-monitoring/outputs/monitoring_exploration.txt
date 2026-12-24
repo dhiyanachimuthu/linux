@@ -1,0 +1,81 @@
+=== 1. /var/log CONTENTS ===
+total 1.1M
+lrwxrwxrwx 1 root      root              39 Aug 27 14:11 README -> ../../usr/share/doc/systemd/README.logs
+-rw-r--r-- 1 root      root             21K Aug 27 14:13 alternatives.log
+drwxr-xr-x 2 root      root            4.0K Dec 24 05:59 apt
+-rw-r----- 1 syslog    adm              16K Dec 24 05:59 auth.log
+-rw-r--r-- 1 root      root            145K Aug 27 14:11 bootstrap.log
+-rw-rw---- 1 root      utmp               0 Aug 27 14:10 btmp
+drwxr-x--- 2 _chrony   _chrony         4.0K Dec 22 04:57 chrony
+drwxr-xr-x 2 root      root            4.0K Aug 24 14:06 dist-upgrade
+-rw-r----- 1 root      adm              36K Dec 24 05:39 dmesg
+-rw-r----- 1 root      adm              37K Dec 22 04:57 dmesg.0
+-rw-r--r-- 1 root      root            315K Dec 24 05:59 dpkg.log
+-rw-r--r-- 1 root      root             790 Aug 27 14:13 fontconfig.log
+drwxr-sr-x+3 root      systemd-journal 4.0K Dec 22 04:57 journal
+-rw-r----- 1 syslog    adm             107K Dec 24 05:41 kern.log
+
+=== 2. DISK USAGE (df -h) ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+=== 3. DIRECTORY SIZE (du -sh ~/linux-phase1/*) ===
+4.0K	/home/dhiya/linux-phase1/README.md
+68K	/home/dhiya/linux-phase1/day1-environment
+140K	/home/dhiya/linux-phase1/day2-filesystem
+104K	/home/dhiya/linux-phase1/day3-permissions
+92K	/home/dhiya/linux-phase1/day4-text-processing
+132K	/home/dhiya/linux-phase1/day5-processes
+132K	/home/dhiya/linux-phase1/day6-networking
+120K	/home/dhiya/linux-phase1/day7-shell-scripting
+24K	/home/dhiya/linux-phase1/day8-system-monitoring
+
+=== 4. MEMORY USAGE (free -h) ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.3Gi       568Mi       6.6Gi       4.2Mi       224Mi       6.7Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+=== 5. SYSTEM UPTIME & LOAD ===
+ 06:04:20 up 24 min,  1 user,  load average: 0.14, 0.11, 0.03
+
+=== 6. VIRTUAL MEMORY & CPU STATS (vmstat) ===
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 0  0      0 6964268   8380 221540    0    0   716   220  378    0  0  0 100  0  0  0
+ 0  0      0 6964028   8380 221608    0    0     0     0  160  102  0  0 100  0  0  0
+ 0  0      0 6964028   8380 221608    0    0     0     0  100   54  0  0 100  0  0  0
+
+=== 7. KERNEL MESSAGES (dmesg - last 10 lines) ===
+[    4.992490] kvm_amd: kvm_amd: Hyper-V enlightened NPT TLB flush enabled
+[    4.992495] kvm_amd: kvm_amd: Hyper-V Direct TLB Flush enabled
+[    4.992497] kvm_amd: Virtual VMLOAD VMSAVE supported
+[    6.308170] systemd-journald[49]: File /var/log/journal/a3b0c2dd4a9f469eadae4fc07aab8cb0/user-1000.journal corrupted or uncleanly shut down, renaming and replacing.
+[    8.036714] WSL (158) ERROR: CheckConnection: connect() failed: 101
+[    8.911473] TCP: eth0: Driver has suspect GRO implementation, TCP performance may be compromised.
+[   48.677780] hv_balloon: Max. dynamic memory size: 7690 MB
+[  130.994426] MemoryReclaim (159): drop_caches: 3
+[ 1201.795416] MemoryReclaim (159): drop_caches: 3
+[ 1342.331706] MemoryReclaim (159): drop_caches: 3
+
+=== 8. JOURNALCTL FILTERS (time, priority, service) ===
+Dec 24 05:59:56 LAPTOP-5MECPVH9 (heartbeat.sh)[1939]: heartbeat.service: Failed at step USER spawning /home/nandhini/linux-phase1/day5-processes/scripts/heartbeat.sh: Invalid argument
+Dec 24 05:59:56 LAPTOP-5MECPVH9 (heartbeat.sh)[1944]: heartbeat.service: Failed to determine credentials for user 'nandhini': Unknown user
+Dec 24 05:59:56 LAPTOP-5MECPVH9 (heartbeat.sh)[1944]: heartbeat.service: Failed at step USER spawning /home/nandhini/linux-phase1/day5-processes/scripts/heartbeat.sh: Invalid argument
+Dec 24 05:59:56 LAPTOP-5MECPVH9 (heartbeat.sh)[1955]: heartbeat.service: Failed to determine credentials for user 'nandhini': Unknown user
+Dec 24 05:59:56 LAPTOP-5MECPVH9 (heartbeat.sh)[1955]: heartbeat.service: Failed at step USER spawning /home/nandhini/linux-phase1/day5-processes/scripts/heartbeat.sh: Invalid argument
+Dec 24 05:59:57 LAPTOP-5MECPVH9 (heartbeat.sh)[1956]: heartbeat.service: Failed to determine credentials for user 'nandhini': Unknown user
+Dec 24 05:59:57 LAPTOP-5MECPVH9 (heartbeat.sh)[1956]: heartbeat.service: Failed at step USER spawning /home/nandhini/linux-phase1/day5-processes/scripts/heartbeat.sh: Invalid argument
+Dec 24 05:59:57 LAPTOP-5MECPVH9 (heartbeat.sh)[1957]: heartbeat.service: Failed to determine credentials for user 'nandhini': Unknown user
+Dec 24 05:59:57 LAPTOP-5MECPVH9 (heartbeat.sh)[1957]: heartbeat.service: Failed at step USER spawning /home/nandhini/linux-phase1/day5-processes/scripts/heartbeat.sh: Invalid argument
+Dec 24 05:59:57 LAPTOP-5MECPVH9 systemd[1]: Failed to start heartbeat.service - Linux Phase 1 Heartbeat Demo Service.
+-- No entries --
+
+=== 9. FAILED SERVICES ===
+  UNIT              LOAD   ACTIVE SUB    DESCRIPTION
+● heartbeat.service loaded failed failed Linux Phase 1 Heartbeat Demo Service
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.

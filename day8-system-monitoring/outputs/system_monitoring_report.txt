@@ -1,0 +1,53 @@
+============================================================
+           LINUX SYSTEM MONITORING REPORT
+  Generated: 2026-12-24 06:04:25 | Host: LAPTOP-5MECPVH9
+============================================================
+
+[1] SYSTEM UPTIME & CPU LOAD
+ 06:04:25 up 25 min,  1 user,  load average: 0.13, 0.10, 0.03
+
+[2] MEMORY UTILIZATION
+               total        used        free      shared  buff/cache   available
+Mem:           7.3Gi       581Mi       6.6Gi       4.2Mi       265Mi       6.7Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+[3] DISK UTILIZATION (/)
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+[4] TOP 5 MEMORY-CONSUMING PROCESSES
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         278  0.0  0.4 123460 32776 ?        Ssl  05:39   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         160  0.0  0.3  44096 29756 ?        Ss   05:39   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root        1530  0.0  0.2 340156 22240 ?        Ssl  05:59   0:00 /usr/libexec/packagekitd
+root          49  0.0  0.2  50400 17048 ?        S<s  05:39   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.1  0.2  24728 15896 ?        Ss   05:39   0:01 /sbin/init
+
+[5] TOP 5 CPU-CONSUMING PROCESSES
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.2  24728 15896 ?        Ss   05:39   0:01 /sbin/init
+root          91  0.1  0.1  34848 12196 ?        Ss   05:39   0:01 /usr/lib/systemd/systemd-udevd
+dhiya        304  0.0  0.0   6900  6216 pts/0    Ss   05:39   0:01 -bash
+root        1530  0.0  0.2 340156 22240 ?        Ssl  05:59   0:00 /usr/libexec/packagekitd
+root          49  0.0  0.2  50400 17048 ?        S<s  05:39   0:00 /usr/lib/systemd/systemd-journald
+
+[6] RECENT SYSTEM ERRORS (journalctl / syslog)
+Dec 24 05:59:57 LAPTOP-5MECPVH9 (heartbeat.sh)[1956]: heartbeat.service: Failed to determine credentials for user 'nandhini': Unknown user
+Dec 24 05:59:57 LAPTOP-5MECPVH9 (heartbeat.sh)[1956]: heartbeat.service: Failed at step USER spawning /home/nandhini/linux-phase1/day5-processes/scripts/heartbeat.sh: Invalid argument
+Dec 24 05:59:57 LAPTOP-5MECPVH9 (heartbeat.sh)[1957]: heartbeat.service: Failed to determine credentials for user 'nandhini': Unknown user
+Dec 24 05:59:57 LAPTOP-5MECPVH9 (heartbeat.sh)[1957]: heartbeat.service: Failed at step USER spawning /home/nandhini/linux-phase1/day5-processes/scripts/heartbeat.sh: Invalid argument
+Dec 24 05:59:57 LAPTOP-5MECPVH9 systemd[1]: Failed to start heartbeat.service - Linux Phase 1 Heartbeat Demo Service.
+
+[7] FAILED SERVICES
+  UNIT              LOAD   ACTIVE SUB    DESCRIPTION
+● heartbeat.service loaded failed failed Linux Phase 1 Heartbeat Demo Service
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.
+
+[8] OVERALL SYSTEM HEALTH
+STATUS: HEALTHY (Disk: 1%, Memory: 8%)
+============================================================
